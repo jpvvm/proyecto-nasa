@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>satelite1</title>
+    <link rel="shortcut icon" href="img/nasa2.png" type="image/x-icon" >
+    <link rel="stylesheet" href="CSS/index.css">
+</head>
+<body>
+  
+  <!----------INICIO HEADER-->  
+    
+  <div class="header">
+
+    
+   <h1>UNIVERSO</h1>
+
+  </div>
+
+
+<!----------------------FIN HEADER-->
+
+<!--------columna menu inicio-->
+
+<div class="claearfix">
+<div class="column menu">
+    <ul>
+     <li><a href="">&#128640 Historia</a></li>
+      <li><a href="">&#128640 Objectivos Cientificos</a></li>
+       <li><a href="">&#128640 Nave Espacial</a></li>
+       <li><a href="">&#128640 Lanzamientos</a></li>
+       <li><a href="">&#128640 Galeria de Imagenes</a></li>
+      <li><a href="">&#128640 Archivos Privados</a></li>
+    </ul>
+
+</div>
+
+</div>
+
+<!---------------------------------contenido principal-->
+
+<div class="column content">
+    
+ <div class="texto">
+
+<h1>Satelite de Sondeo</h1>
+
+<h3>El Satélite de Sondeo de Exoplanetas en Tránsito, (en inglés Transiting Exoplanet Survey Satellite - TESS) es un telescopio espacial que forma parte del Programa Explorers de la NASA y está diseñado para buscar exoplanetas utilizando el método de tránsito en un área 400 veces mayor que la abarcada por la misión Kepler.[4]​ Su lanzamiento se realizó con éxito el 18 de abril de 2018[5]​[6]​[7]​ después de que fuera varias veces aplazado por diversas razones, entre las que cabe destacar, problemas de guiado, navegación y control del lanzador.[8]​[2]​[9]​[1]​ Se espera encontrar más de 20,000 exoplanetas,[10]​ en comparación con aproximadamente los 3,800 exoplanetas descubiertos hasta el momento de su lanzamiento.[11]​</h3>
+
+</div>
+
+ <img src="img/satelite.png" alt="" style="width: 30%;margin-top: 50px;">
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>
